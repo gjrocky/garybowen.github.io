@@ -53,24 +53,50 @@
       border-radius: 6px;
       margin-top: 20px;
     }
+    .button-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .signup-button {
+      background: #4CAF50;
+      color: white;
+      padding: 12px 24px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.3s ease;
+    }
+    .signup-button:hover {
+      background: #45a049;
+    }
   </style>
 </head>
 <body>
   <header>
     <h1>Gary Bowen Services</h1>
-    <p>Professional reminders and updates</p>
+    <p>Appointment reminders and scheduling updates</p>
   </header>
 
   <section>
     <h2>About Me</h2>
-    <p>Hello, my name is Gary Bowen. I provide appointment reminders and scheduling updates to individuals who have opted in to receive text messages from me. My goal is to ensure clear communication and timely updates for my clients.</p>
+    <p>Hello, my name is Gary Bowen. I send appointment reminders and scheduling updates to individuals who have opted in to receive text messages from me. My goal is to ensure clear communication and timely updates for my clients.</p>
 
-    <h2>How It Works</h2>
-    <p>By providing your phone number, you agree to receive relevant text message notifications regarding scheduling and important updates. These messages are strictly transactional and are never used for marketing or promotional purposes.</p>
+    <h2>Sign Up for Text Updates</h2>
+    <p>Click the button below to securely provide your phone number and opt in to receive text updates. You can opt out at any time by replying STOP to any message.</p>
+
+    <div class="button-container">
+      <a href="https://forms.gle/ZNkJU8zz79si4bii7" target="_blank" class="signup-button">
+        Sign Up Here
+      </a>
+    </div>
 
     <div class="optin">
       <p><strong>Opt-In Disclosure:</strong><br>
-      By entering your phone number, you agree to receive text updates related to our services. Message and data rates may apply. Reply STOP to opt out, HELP for help.</p>
+      By entering your phone number, you agree to receive text updates related to our services. 
+      Message and data rates may apply. Reply STOP to opt out, HELP for help.</p>
     </div>
 
     <div class="contact">
